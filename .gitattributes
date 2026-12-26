@@ -1,0 +1,6 @@
+# Normalize line endings across Windows/macOS/Linux; preserve strict LF on POSIX scripts
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.ps1 text eol=lf

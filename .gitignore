@@ -1,0 +1,22 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local caches & temporary files
+.cache/
+*.tmp
+*.log
